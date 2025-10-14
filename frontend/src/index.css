@@ -1,0 +1,126 @@
+/* ========================================
+   Fonts (Google Fonts)
+======================================== */
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Montserrat:wght@100;300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========================================
+   Base : hauteur, marges, typo, reset
+======================================== */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #F6EFD7;
+}
+
+@layer base {
+  html {
+    font-family: 'Montserrat', sans-serif;
+  }
+}
+
+section { scroll-margin-top: 6rem; }
+@media (min-width: 768px) {
+  section { scroll-margin-top: 4rem; }
+}
+
+/* ========================================
+   Boutons : primaires, secondaires
+======================================== */
+@layer components {
+  /* ========== Gabarit commun mobile ========== */
+  .btn-primary,
+  .btn-secondary,
+  .btn-tertiary {
+    @apply block w-full max-w-[320px] mx-auto text-center rounded-md uppercase font-light tracking-wide py-2 px-6 transition-colors duration-200;
+  }
+  @screen md {
+    .btn-primary,
+    .btn-secondary,
+    .btn-tertiary {
+      @apply inline-block w-auto mx-0;
+    }
+  }
+
+  /* ========== Variantes ========== */
+  .btn-primary {
+    @apply bg-[#51816B] text-[#F6EFD7];
+  }
+  .btn-primary:hover { @apply bg-[#2D5744]; }
+  .btn-primary:active { @apply bg-[#204232]; }
+
+  .btn-secondary {
+    @apply bg-[#F6EFD7] text-[#51816B];
+  }
+  .btn-secondary:hover { @apply bg-[#BDBE99]; }
+  .btn-secondary:active { @apply bg-[#838370]; }
+
+  .btn-tertiary {
+    background-color: #8E3948; /* fond rouge Origini */
+    color: #F6EFD7;            /* texte crème */
+  }
+  .btn-tertiary:hover { background-color: #6A2C37; }
+  .btn-tertiary:active { background-color: #4D1E29; }
+}
+
+/* ========================================
+   Layout full-bleed & section width
+======================================== */
+@layer utilities {
+  .full-bleed {
+    position: relative;
+    width: 100vw;
+    max-width: 100vw;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    box-sizing: border-box;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .section-inner {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    max-width: 80rem; 
+  }
+
+  @media (min-width: 768px) {
+    .section-inner {
+      padding-left: 3rem;
+      padding-right: 3rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .section-inner {
+      padding-left: 6rem;
+      padding-right: 6rem;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .section-inner {
+      padding-left: 8rem;
+      padding-right: 8rem;
+    }
+  }
+}
+
+/* Masque la scrollbar horizontale sur mobile (Webkit) */
+.hide-scroll::-webkit-scrollbar { display: none; }
+.hide-scroll { -ms-overflow-style: none; scrollbar-width: none; }

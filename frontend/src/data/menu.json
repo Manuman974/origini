@@ -1,0 +1,14 @@
+[
+  {
+    "category": "Antipasti",
+    "items": ["Burrata crémeuse", "Aubergines grillées", "Poivrons marinés", "Charcuteries italiennes"]
+  },
+  {
+    "category": "Pasta Fresca",
+    "items": ["Ravioli ricotta-épinards", "Tagliatelle al ragù", "Penne alla Norma", "Gnocchi pesto maison"]
+  },
+  {
+    "category": "Dolci",
+    "items": ["Tiramisu classique", "Panna cotta au coulis de fruits rouges", "Cantuccini maison"]
+  }
+]
